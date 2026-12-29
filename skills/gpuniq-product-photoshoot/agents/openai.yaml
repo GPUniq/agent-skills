@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUniq · Product photography"
+  short_description: "Produce studio, lifestyle and campaign product shots"
+  default_prompt: "Use $gpuniq-product-photoshoot to plan studio and lifestyle shots for this ceramic pour-over without changing its glaze."

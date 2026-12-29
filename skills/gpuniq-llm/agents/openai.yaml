@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUniq · LLM API"
+  short_description: "Connect an app to GPUniq chat, responses or embeddings"
+  default_prompt: "Use $gpuniq-llm to connect my Python service to GPUniq chat completions and add an offline request test."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUniq · Brand kit"
+  short_description: "Build a visual system with a tested palette and handoff"
+  default_prompt: "Use $gpuniq-brandkit to make an accessible palette and a compact identity guide for my bike repair shop."

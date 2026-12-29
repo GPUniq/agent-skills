@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUniq · Faceless video"
+  short_description: "Storyboard, assemble and caption narrated videos"
+  default_prompt: "Use $gpuniq-faceless-video to storyboard a 30-second explainer about why coffee blooms, with a timed shot list and captions."

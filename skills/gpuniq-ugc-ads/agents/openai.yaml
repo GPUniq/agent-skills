@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUniq · Short video ads"
+  short_description: "Create short product demos, ad hooks and shot lists"
+  default_prompt: "Use $gpuniq-ugc-ads to plan a vertical product demo for this travel mug with two alternate openings."

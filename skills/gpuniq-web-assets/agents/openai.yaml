@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUniq · Website visuals"
+  short_description: "Create and integrate responsive site images and loops"
+  default_prompt: "Use $gpuniq-web-assets to plan responsive hero artwork for my landing page with text on the left."

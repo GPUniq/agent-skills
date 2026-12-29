@@ -1,0 +1,14 @@
+{
+  "name": "gpuniq",
+  "version": "1.0.0",
+  "description": "Create images and videos, compare and rent cloud GPUs, and integrate LLM APIs with GPUniq. Generations and rentals use your balance.",
+  "author": {
+    "name": "GPUniq",
+    "url": "https://gpuniq.com"
+  },
+  "homepage": "https://gpuniq.com/mcp",
+  "repository": "https://github.com/GPUniq/agent-skills",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://gpuniq.com/legal/privacy-policy",
+  "icon": "./assets/icon.png"
+}

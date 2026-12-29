@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUniq · Marketplace cards"
+  short_description: "Plan and create accurate product listing image sets"
+  default_prompt: "Use $gpuniq-marketplace-cards to turn my product sheet into a main listing photo and three evidence-backed feature cards."

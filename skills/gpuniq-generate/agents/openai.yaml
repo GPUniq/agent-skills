@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUniq · Images and video"
+  short_description: "Create, edit and price images and video clips"
+  default_prompt: "Use $gpuniq-generate to estimate a six-second vertical clip of rain on a night train window. Do not generate it yet."

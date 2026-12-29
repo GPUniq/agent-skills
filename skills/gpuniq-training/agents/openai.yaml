@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUniq · Training on GPUs"
+  short_description: "Plan PyTorch runs, checkpoints and safe recovery"
+  default_prompt: "Use $gpuniq-training to plan a resumable LoRA run with a hard two-hour budget and no order yet."

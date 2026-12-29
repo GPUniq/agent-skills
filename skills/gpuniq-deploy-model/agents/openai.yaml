@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUniq · Serve a model"
+  short_description: "Plan and launch a public model on a vLLM GPU"
+  default_prompt: "Use $gpuniq-deploy-model to size a dedicated Qwen/Qwen3-8B endpoint with 8K context and show the quote before launch."
