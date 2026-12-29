@@ -1,0 +1,29 @@
+{
+  "name": "gpuniq",
+  "version": "1.0.0",
+  "description": "Create images and videos, compare and rent cloud GPUs, and integrate LLM APIs with GPUniq. Generations and rentals use your balance.",
+  "author": {
+    "name": "GPUniq",
+    "url": "https://gpuniq.com"
+  },
+  "homepage": "https://gpuniq.com/mcp",
+  "repository": "https://github.com/GPUniq/agent-skills",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./openai.mcp.json",
+  "interface": {
+    "displayName": "GPUniq",
+    "shortDescription": "Generate media, manage cloud GPUs and integrate LLMs",
+    "developerName": "GPUniq",
+    "category": "Productivity",
+    "websiteURL": "https://gpuniq.com/mcp",
+    "privacyPolicyURL": "https://gpuniq.com/legal/privacy-policy",
+    "defaultPrompt": [
+      "Compare available GPUs for two hours of PyTorch training without placing an order.",
+      "Quote a vertical video of a city in the rain. Wait for my approval.",
+      "Help me set up the GPUniq LLM API in my project."
+    ],
+    "logo": "./assets/icon.png",
+    "brandColor": "#9464E6"
+  }
+}

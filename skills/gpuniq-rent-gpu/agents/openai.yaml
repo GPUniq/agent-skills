@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUniq · GPU rentals"
+  short_description: "Quote, start, inspect, extend or stop GPU rentals"
+  default_prompt: "Use $gpuniq-rent-gpu to get an exact two-hour ComfyUI quote and wait for my approval."

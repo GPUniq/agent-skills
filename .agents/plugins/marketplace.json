@@ -1,0 +1,20 @@
+{
+  "name": "gpuniq",
+  "interface": {
+    "displayName": "GPUniq"
+  },
+  "plugins": [
+    {
+      "name": "gpuniq",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

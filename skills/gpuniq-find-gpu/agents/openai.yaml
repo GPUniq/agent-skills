@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUniq · Find a GPU"
+  short_description: "Compare available GPU machines against a workload"
+  default_prompt: "Use $gpuniq-find-gpu to compare two-hour PyTorch machines with at least 24 GB per GPU. Do not book."

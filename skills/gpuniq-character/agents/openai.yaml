@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUniq · Character consistency"
+  short_description: "Keep a fictional character consistent across scenes"
+  default_prompt: "Use $gpuniq-character to develop a turnaround sheet for an original lighthouse keeper mascot."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUniq · Cost comparison"
+  short_description: "Compare per-token costs and break-even GPU hours"
+  default_prompt: "Use $gpuniq-cost-optimizer to compare 1,000 requests at 2,000 input and 300 output tokens each using two current text models."

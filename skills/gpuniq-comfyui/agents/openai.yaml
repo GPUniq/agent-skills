@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUniq · ComfyUI"
+  short_description: "Match a ComfyUI workflow to a GPU and disk"
+  default_prompt: "Use $gpuniq-comfyui to find a GPU for a preloaded ComfyUI image editing workflow and estimate the first hour."

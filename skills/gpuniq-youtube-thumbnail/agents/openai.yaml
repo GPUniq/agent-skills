@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUniq · Video thumbnails"
+  short_description: "Design readable YouTube thumbnails and vertical covers"
+  default_prompt: "Use $gpuniq-youtube-thumbnail to design two thumbnail concepts for my video comparing a 24 GB GPU with a 48 GB GPU."

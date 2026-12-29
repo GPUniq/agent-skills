@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUniq · Model selection"
+  short_description: "Compare live GPUniq models by task and constraints"
+  default_prompt: "Use $gpuniq-models to compare two models for long-context extraction with vision and list what I should test."

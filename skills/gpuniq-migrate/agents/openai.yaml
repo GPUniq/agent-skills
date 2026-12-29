@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUniq · API migration"
+  short_description: "Move model calls to GPUniq with a tested rollback"
+  default_prompt: "Use $gpuniq-migrate to audit this app's OpenAI calls and prepare a reversible GPUniq patch without sending live traffic."
